@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ahmad Nadhief — Website Pribadi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg: #0f1724;
+      --card: #0b1220;
+      --text: #e6eef8;
+      --muted:#9fb0c8;
+      --accent: linear-gradient(135deg,#7c3aed,#06b6d4);
+      --glass: rgba(255,255,255,0.03);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;color:var(--text);background:linear-gradient(180deg,#071029 0%, #0b1724 100%);}
+    a{color:inherit;text-decoration:none}
+    header{position:sticky;top:12px;display:flex;justify-content:space-between;align-items:center;padding:12px 20px;max-width:1100px;margin:0 auto;z-index:10}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:44px;height:44px;border-radius:10px;background:var(--accent);display:flex;align-items:center;justify-content:center;font-weight:700;box-shadow:0 6px 18px rgba(124,58,237,0.18)}
+    nav{display:flex;gap:14px;align-items:center}
+    nav a{padding:8px 12px;border-radius:8px;color:var(--muted);font-weight:600}
+    nav a:hover{background:var(--glass);color:var(--text)}
+    .container{max-width:1100px;margin:30px auto;padding:24px}
+
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:28px;align-items:center}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:26px;border-radius:16px;box-shadow:0 8px 30px rgba(2,6,23,0.6);}
+    h1{font-size:34px;margin:0 0 6px}
+    .subtitle{color:var(--muted);margin-bottom:16px}
+    .cta{display:flex;gap:12px;margin-top:14px}
+    .btn{background:var(--accent);padding:10px 14px;border:none;border-radius:10px;color:white;font-weight:700;cursor:pointer}
+    .ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:10px 14px;border-radius:10px;color:var(--text);cursor:pointer}
+
+    .profile{display:flex;flex-direction:column;align-items:center;gap:16px}
+    .avatar{width:220px;height:220px;border-radius:20px;background:linear-gradient(180deg,#111827,#0b1220);display:flex;align-items:center;justify-content:center;font-size:64px;color:#9fb0c8}
+    .stats{display:flex;gap:12px;width:100%;justify-content:space-between}
+    .stat{background:rgba(255,255,255,0.02);padding:12px;border-radius:12px;text-align:center;flex:1}
+    .stat h3{margin:0}
+
+    section{margin-top:22px}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .project{padding:14px;border-radius:12px;background:rgba(255,255,255,0.02)}
+    .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+    .tag{padding:6px 8px;border-radius:8px;background:rgba(255,255,255,0.03);font-size:13px}
+
+    form{display:flex;flex-direction:column;gap:10px}
+    input,textarea,select{background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.04);padding:10px;border-radius:8px;color:var(--text);resize:vertical}
+
+    footer{margin-top:28px;text-align:center;color:var(--muted);font-size:14px;padding:18px}
+
+    @media (max-width:980px){.hero{grid-template-columns:1fr} .projects,.grid-3{grid-template-columns:repeat(2,1fr)} .avatar{width:160px;height:160px}}
+    @media (max-width:600px){nav{display:none} .projects,.grid-3{grid-template-columns:1fr} .card{padding:18px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">AN</div>
+      <div>
+        <div style="font-weight:700">Ahmad Nadhief</div>
+        <div style="font-size:12px;color:var(--muted)">Mahasiswa • Web Pribadi</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+      <button class="ghost" id="themeBtn">Toggle Theme</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="hero">
+      <div class="card">
+        <h1>Halo, saya Ahmad Nadhief 👋</h1>
+        <div class="subtitle">Saya adalah seorang Mahasiswa yang sedang belajar dan berkembang dalam dunia teknologi.</div>
+        <p>Saya memiliki semangat untuk mempelajari hal-hal baru terutama di bidang teknologi dan pemrograman, serta bercita-cita menjadi programmer profesional.</p>
+        <div class="cta">
+          <a class="btn" href="#contact">Hubungi Saya</a>
+          <a class="ghost" href="#projects">Lihat Portfolio</a>
+        </div>
+
+        <section id="about">
+          <h2 style="margin-top:18px">Tentang Saya</h2>
+          <p class="subtitle">Beberapa informasi dasar tentang saya.</p>
+          <div class="grid-3" style="margin-top:12px">
+            <div class="card project"><strong>Lokasi</strong><div class="tags"><span class="tag">Batukalangan</span></div></div>
+            <div class="card project"><strong>Pekerjaan</strong><div class="tags"><span class="tag">Mahasiswa</span></div></div>
+            <div class="card project"><strong>Kontak</strong><div class="tags"><span class="tag">085648444081</span></div></div>
+          </div>
+
+          <div class="grid-3" style="margin-top:12px;grid-template-columns:repeat(2,1fr)">
+            <div class="card project"><strong>Cita-cita</strong><div class="tags"><span class="tag">Programmer</span></div></div>
+            <div class="card project"><strong>Hobi</strong><div class="tags"><span class="tag">Nganggur</span></div></div>
+            <div class="card project"><strong>Keahlian Utama</strong><div class="tags"><span class="tag">Untuk saat ini hanya bisa tidur</span></div></div>
+            <div class="card project"><strong>Domisili</strong><div class="tags"><span class="tag">Batukalangan</span></div></div>
+          </div>
+        </section>
+      </div>
+
+      <aside class="profile card">
+        <div class="avatar">AN</div>
+        <div style="text-align:center">
+          <div style="font-weight:700">Ahmad Nadhief</div>
+          <div style="font-size:13px;color:var(--muted)">Mahasiswa</div>
+        </div>
+        <div class="stats" style="margin-top:8px">
+          <div class="stat"><h3>0</h3><div style="font-size:12px;color:var(--muted)">Projects</div></div>
+          <div class="stat"><h3>1</h3><div style="font-size:12px;color:var(--muted)">Years</div></div>
+          <div class="stat"><h3>100%</h3><div style="font-size:12px;color:var(--muted)">Semangat</div></div>
+        </div>
+        <div style="display:flex;gap:10px;margin-top:14px;flex-wrap:wrap;justify-content:center">
+          <a href="https://www.instagram.com/nadhief_16/" target="_blank" class="btn" style="background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);">Instagram</a>
+          <a href="https://www.tiktok.com/@makhluk_asinggggggg" target="_blank" class="btn" style="background:black;color:white;border:1px solid #ff0050;">TikTok</a>
+        </div>
+      </aside>
+    </div>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <p class="subtitle">Belum ada proyek yang ditampilkan.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <p class="subtitle">Kemampuan yang sedang dipelajari dan dikembangkan.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px">
+        <div class="tag">HTML</div>
+        <div class="tag">CSS</div>
+        <div class="tag">JavaScript</div>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Pendidikan</h2>
+      <div class="grid-3" style="margin-top:12px;grid-template-columns:1fr">
+        <div class="card project"><strong>SDN GRO'OM</strong><div class="tags"><span class="tag">2012 - 2017</span></div></div>
+        <div class="card project"><strong>SMPN SATU ATAP GRO'OM</strong><div class="tags"><span class="tag">2018 - 2020</span></div></div>
+        <div class="card project"><strong>MA MIFTAHUL ULUM BETTET</strong><div class="tags"><span class="tag">2021 - 2023</span></div></div>
+        <div class="card project"><strong>UNIVERSITAS ISLAM MADURA</strong><div class="tags"><span class="tag">2024 - Sekarang</span></div></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p class="subtitle">Hubungi saya melalui formulir di bawah ini atau lewat nomor kontak langsung.</p>
+      <div class="card" style="margin-top:12px">
+        <form onsubmit="handleContact(event)">
+          <input type="text" id="name" placeholder="Nama" required />
+          <input type="email" id="email" placeholder="Email" required />
+          <input type="text" id="subject" placeholder="Subjek" />
+          <textarea id="message" rows="5" placeholder="Pesan" required></textarea>
+          <div style="display:flex;gap:10px">
+            <button class="btn" type="submit">Kirim</button>
+            <button type="button" class="ghost" onclick="downloadResume()">Unduh Resume</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="year"></span> Ahmad Nadhief — Dibuat dengan ❤️
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function handleContact(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value;
+      const email = document.getElementById('email').value;
+      const subject = document.getElementById('subject').value;
+      const message = document.getElementById('message').value;
+      alert(`Terima kasih ${name}! Pesan Anda telah diterima.\n\nSubjek: ${subject}\nEmail: ${email}\nPesan: ${message}`);
+      e.target.reset();
+    }
+
+    function downloadResume(){
+      const resume = `Ahmad Nadhief\nMahasiswa\nKontak: 085648444081\n\nCita-cita: Programmer\nHobi: Nganggur\nKeahlian: Tidur\n`;
+      const blob = new Blob([resume],{type:'text/plain'});
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url; a.download = 'Resume-AhmadNadhief.txt';
+      document.body.appendChild(a); a.click(); a.remove(); URL.revokeObjectURL(url);
+    }
+
+    const themeBtn = document.getElementById('themeBtn');
+    themeBtn.addEventListener('click', ()=>{
+      if(document.documentElement.style.getPropertyValue('--bg') === ''){
+        document.body.style.background = 'linear-gradient(180deg,#f8fafc 0%, #ffffff 100%)';
+        document.documentElement.style.setProperty('--text','#071129');
+        document.documentElement.style.setProperty('--muted','#475569');
+      } else {
+        document.body.style.background = 'linear-gradient(180deg,#071029 0%, #0b1724 100%)';
+        document.documentElement.style.setProperty('--text','#e6eef8');
+        document.documentElement.style.setProperty('--muted','#9fb0c8');
+      }
+    });
+  </script>
+</body>
+</html>
